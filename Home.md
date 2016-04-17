@@ -1,4 +1,6 @@
-# Screen Shot
+# Screen Cast
+
+![screencast1.gif](https://raw.githubusercontent.com/wiki/miyakogi/asyncjedi/screencast1.gif)
 
 ### Default
 
